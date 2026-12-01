@@ -1,0 +1,1 @@
+Copy your existing CV PDF into this folder and rename it exactly to CV.pdf. The website download buttons expect assets/CV.pdf.
